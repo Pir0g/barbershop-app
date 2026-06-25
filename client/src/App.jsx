@@ -35,7 +35,7 @@ export default function App() {
       <header className="app-header">
         <div className="header-inner">
           <div className="logo-block">
-            <div className="logo-icon">✂</div>
+            <div className="logo-icon"><img src="/favicon.png"/></div>
             <div>
               <div className="logo-title">БАРБЕРШОП</div>
               <div className="logo-sub">Учёт клиентов и расписание</div>

@@ -3,14 +3,12 @@ import { api } from '../api/api';
 
 const LEVELS = ['Мастер', 'Топ-мастер', 'Шеф-мастер'];
 
-// Коэффициенты цены по уровню мастера
 const LEVEL_MULT = {
   'Мастер':     1.0,
   'Топ-мастер': 1.5,
   'Шеф-мастер': 2.2,
 };
 
-// Округление до ближайших 50 ₽
 const calcPrice = (base, level) => {
   const mult = LEVEL_MULT[level] || 1.0;
   return Math.round(Number(base) * mult / 50) * 50;
@@ -150,7 +148,6 @@ export default function AddMasterForm({ onMasterAdded }) {
             </div>
           </div>
 
-          {/* ── Услуги с ценой по уровню ── */}
           <div className="section-divider">Услуги мастера</div>
           {svcError && <div className="bs-alert-danger">{svcError}</div>}
           {!svcError && services.length === 0 && (
